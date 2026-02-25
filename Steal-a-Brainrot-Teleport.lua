@@ -17,17 +17,11 @@ local HumanoidRootPart = Character:WaitForChild("HumanoidRootPart")
 local Humanoid = Character:WaitForChild("Humanoid")
 
 -- Teleport locations for the Steal a Brainrot map
+-- Coordinates extracted from in-game coordinate display
 local TeleportLocations = {
-    ["Lobby/Spawn"] = CFrame.new(0, 5, 0),
-    ["Brainrot Vault"] = CFrame.new(150, 10, -200),
-    ["Secret Room"] = CFrame.new(-100, 25, 300),
-    ["Rooftop"] = CFrame.new(50, 80, -50),
-    ["Underground Tunnel"] = CFrame.new(-200, -15, 100),
-    ["Guard Tower"] = CFrame.new(250, 45, 150),
-    ["Exit Zone"] = CFrame.new(-300, 5, -300),
-    ["Loot Room"] = CFrame.new(100, 10, 100),
-    ["Safe Zone"] = CFrame.new(0, 5, -400),
-    ["Boss Area"] = CFrame.new(300, 15, 0),
+    ["Zona de Coleta"] = CFrame.new(-352.75, -6.86, 114.48),
+    ["Plataformas"] = CFrame.new(-336.08, -5.10, 100.88),
+    ["Loja / Maquina de Fusao"] = CFrame.new(-350.38, -7.00, 75.48),
 }
 
 -- Configuration
